@@ -8,7 +8,7 @@ def read_xvg(file_path):
 
 # List of file paths for RMSD xvg files
 file_paths = ['rmsd1.xvg', 'rmsd2.xvg', 'rmsd3.xvg']  # Update with your file paths
-labels = ['cognate', 'Homo', 'DH']  # Update with your desired labels
+labels = ['cognate', 'Homogentisic acid', 'DHBA']  # Update with your desired labels
 
 # Read data from each file
 data = [read_xvg(file) for file in file_paths]
