@@ -5,14 +5,14 @@ Python-based RMSD and RMSF analysis and visualization of GROMACS molecular dynam
 
 ### Comparative RMSD of Three Molecular Systems
 
-The following graph illustrates RMSD variations during 500 ns molecular dynamics simulations.
+The following graph illustrates RMSD variations during 500 ns molecular dynamics simulations of three different systems.
 
 ![RMSD Comparison](rmsd500all.jpg)
 
 **Systems:**
-- Cognate
-- Homogentisic acid
-- DHBA
+- Cognate complex
+- Homogentisic acid complex
+- DHBA complex
 
 **X-axis:** Time (ns)
 
