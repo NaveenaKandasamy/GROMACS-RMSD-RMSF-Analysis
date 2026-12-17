@@ -7,7 +7,7 @@ Python-based RMSD and RMSF analysis and visualization of GROMACS molecular dynam
 
 The following graph illustrates RMSD variations during 500 ns molecular dynamics simulations.
 
-![RMSD Comparison](RMSD_Comparison.png)
+![RMSD Comparison](rmsd500all.jpg)
 
 **Systems:**
 - Cognate
